@@ -1,0 +1,35 @@
+<!-- صفحة الترحيب -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Welcome</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../index.css" />
+  </head>
+  <body>
+    <div class="contener">
+      <div class="content">
+        <button  onclick="logout()" class="btn-log">
+          LogOut
+          
+        </button>
+        <h1 id="welcomeText">Welcome</h1>
+        <!-- ----------------------الاضافة الجديدة ----------------------------- -->
+       <div class="message-wrapper">
+         <h1> This message For you 🌚❤️ </h1>
+        
+                <button onclick="quote()" class="btn-pink" > Click me  </button>
+        <p id="quote" class="quote-box"></p>
+       </div>
+        <!-- --------------------------------------------------- -->
+        
+      </div>
+    </div>
+    <script src="../js-folder/index-quote.js"></script>
+  </body>
+</html>
